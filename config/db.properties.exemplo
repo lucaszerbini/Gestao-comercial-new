@@ -1,0 +1,11 @@
+# Copie este arquivo para "db.properties" na MESMA pasta do .jar (ou na raiz do projeto)
+# e preencha com os dados do computador que roda o MySQL.
+
+# IP do servidor na rede local. No próprio servidor, pode usar localhost.
+db.host=192.168.1.10
+db.porta=3306
+db.banco=gestao_comercial
+
+# Usuário criado pelo script sql/02_usuario_aplicacao.sql (nunca use root).
+db.usuario=gestao_app
+db.senha=TROQUE_ESTA_SENHA
