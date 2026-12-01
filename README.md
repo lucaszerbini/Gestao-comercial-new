@@ -1,3 +1,4 @@
+Grupo D
 # Gestão Comercial — versão Java
 
 Sistema desktop de gestão para pequenos comércios: **clientes, produtos e estoque, pedidos com
