@@ -1,0 +1,14 @@
+br.com.gestaocomercial
+br.com.gestaocomercial.config
+br.com.gestaocomercial.dao
+br.com.gestaocomercial.exception
+br.com.gestaocomercial.integracao.cep
+br.com.gestaocomercial.integracao.codigobarras
+br.com.gestaocomercial.integracao.impressao
+br.com.gestaocomercial.model
+br.com.gestaocomercial.service
+br.com.gestaocomercial.service.calculo
+br.com.gestaocomercial.util
+br.com.gestaocomercial.view.componentes
+br.com.gestaocomercial.view.formularios
+br.com.gestaocomercial.view.telas

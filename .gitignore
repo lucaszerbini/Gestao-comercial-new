@@ -1,8 +1,6 @@
 # Build do Maven (gerado por mvn package)
 target/
 
-# Javadoc gerado (regenere com: mvn javadoc:javadoc)
-docs/javadoc/
 
 # Configuração de conexão com senha — nunca versionar (use config/db.properties.exemplo)
 db.properties
